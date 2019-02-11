@@ -1,0 +1,13 @@
+[QGIS Download](https://qgis.org/en/site/forusers/download.html)
+
+![QGIS Installation Part 1](https://k174zq.ch.files.1drv.com/y4m3mItPX4jztn-YKpHZ8z1ZMo0GRcNmogdDILDsk0SyZL7fsDUNhRaPk_zFJPErgczxZFwGhxZMr9g2SworAHonCmLyD_ASAlBtrtQO9WfPA_lX9brV_miB_-nxQ_g6S_VkKCNW1ubvYtFKN9vVBemGsix0pvcz-yc4vnCjud3EUMNex9UcDHZYXFI4AOlPXHs7IcFvI-ShjbzgTP_aFxxaA?width=1920&height=1032&cropmode=none)
+
+![QGIS Install Location](https://k14nca.ch.files.1drv.com/y4m04F4ticggU18-lBTa0RlmGjIwFB8H5JN8DOgiDwrkZGJf74d8G4e6bTWfCyRMQpJIFv1HC_KAh1mpJO9l3sQU28-i4km7Y4R5b3fpmrF1aNdYoL-qLugRaz5U0C5Go2M8mjORzx9TslKAD45sk4oyVL89MGTwjT48IDh8SicVRqJPgI6QjegKYZUaat9l4_oMhr60NC4xa5JRFlqfsocHA?width=1920&height=964&cropmode=none)
+
+![QGIS Installation Part 2](https://9xqcog.ch.files.1drv.com/y4mFu9d9BkqBWvjCde-LEPoHsZSche9YbBMfnTjfbzlaH4-ldjFYazRWVRB2lyihFH-Jz-fDwep90ZXMGZFkIpY0yzMc0J8umRrFL9wr0HFLb_mZrKuph6A354pRM5kgOZNsVQqV_7YYKpguv7c1rHJxZqdiyXWVqS1_KtLcA-GM6DW0qVyWJvYOPIH-e1AGWRJQyM1nHMj18cuMRUnakwV8g?width=660&height=371&cropmode=none)
+
+![QGIS Installation Part 3](https://9xs3fg.ch.files.1drv.com/y4m3KFIvRNv86jm9FcWjsJ-UylsduILpRa1LaJTfYhZueFbIIh7pWTQdHpjpPsZ9aibSOq6Y__QWByPfxAGUOMS73_WJhzDL8mz7q7mQeTkdNOv0fuoyZms6c6JinaLB1ZAgvf12qcAm_dTQ8xZMO2c1ibQ96eIjxRs5qHJQ2laSEsq97SFFTZwqM19qmerBzieoOt8PNTlgnXJPKBrVfFpwg?width=660&height=371&cropmode=none)
+
+![QGIS Installation Part 4](https://9xqofa.ch.files.1drv.com/y4mq2HcBdO1k1vlNAUmt88dXl9lFig4P30nGDAaxr7U0WcZJ5JlF8dkmGlslkX0EzG2YrSimp7QSvJS0sHJri9Fckkl6hSH8EdG61-YqYwQ3NhTTQ3XEjpWQ3brZAYsFmBrO5_tPASuIdedrUY3U4CRFTWjq289N-KwjJ9qQ-BdhrU8f3Ss6kPmRXs2HM9HCoaNo5BLDYCXqkwJrQe724uPnw?width=1024&height=576&cropmode=none)
+
+![QGIS Installation Part 5](https://9xspia.ch.files.1drv.com/y4mUTM1PQfyQUGt4KM1AqwKnTOtbu1hytNQRyKZe1NQbT6si1tahEI_nGRL32kX9ZjC3yqlc-eZnxuIK1JX4gztVx-jUVchOUC87kt50s9HlusP6jaJdpxijE8aic41vxQiLIU5JsDDnQIu49lzorU8nH4Uqjvc4VdYXLm-3YHHXnl8qUcp2_GUVgVXV_vjGvM3J734du5XIO2H-RI-G4IS9g?width=1024&height=576&cropmode=none)
