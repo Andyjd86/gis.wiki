@@ -1,18 +1,35 @@
 * Links to OS and why there is the need
 * Installation instructions
 * connect to spatialite
+![](https://ialvfa.ch.files.1drv.com/y4msjRmne_D2124z2TcfsN5_guOfqUVWzVSkFGHd2_QEFUKYlvEf7AQpCGFy5WPQDNLaQe5o40WRAdN7vk34BlaHFQc9C9u2EIEog7cRu-ZwXd8xsUukrJVt1Vh84RW5oZ5u4URyu7ZYGn1QdQtDxOIHgQTLOItZXxz0n53QBwoPf5Beh9dXYXfpbB-rMaIUcAscS9URDnnKCIeq4fg4gvuNA?width=33&height=31&cropmode=none)
+![](https://iajb5w.ch.files.1drv.com/y4msbaNXACZdawFGn04KUZeH_LVPl21XbysSHHSRBKQf_Lzq3Ke8lzuDdRG6X2XW54iXs71EMfi6I_BxmI2gU9o3pXKhXROh0GYHSiIDEVbuQSyW1Ql6KjW1D5_bagvKLxNnrCVnPU4cgfdyntLpvz62aOZuXKg5pr-6dI9s_fFTS00g-cbh20kmVKcORz2QCaxhrlR6ArM-IU9802aqtTqOg?width=1002&height=687&cropmode=none)
 * add layers
+![](https://wgaqda.ch.files.1drv.com/y4mezv-1-4TFWOPexo7OIMr7lpvsEjUiKIYyYgWPEPmQp58Kjv-7w_iES-VDBvBuK--vPLEyOYcemfzxS2uRYnsiaZ1VlB-ZLwoyOoHj8ZsP-RF7dTS_-_V4NdpLGt-TOEgSrz7ecCFGvdLjoAlPP2DT7JUemdnzSH5Sr4GQTKo493fLib03J8Z7Cih3Vfm_8v3i4GsP3oatz1iQA5VDwunxQ?width=1002&height=687&cropmode=none)
 * open attribute table
+![](https://ialcww.ch.files.1drv.com/y4mqFK71isZrSlQuIYDDVcKLzN38EVr-F_2152Fx3fWefAR3EccVKaH3es0lqw16FhaEJbGPa1oYQ928jMDGJ6WsWJ5SD_Oj_qlpwCZdPSf9WdNWHLce5FtrIM0Yp7NipBjOjSpXabumSn9wT5jMAtBxnxzin26OJGXOMaHTKUm-wO20i-wBn3LV4fk06_IehisoYcAobUY-5i7UwqUlqOPEQ?width=33&height=33&cropmode=none)
+![](https://iaj30a.ch.files.1drv.com/y4mzhm41yrq4Hh13B0B8zsmEIVf_wA5ilVDNh9mYCHYO5BOayO8yh69Ih_RL0VBgGi6qRq_2m2tG6M2hi_efp6ky0rUHMb-29Vbse1QBlTc6vYTztg_VksihM092cfy7XbjxI8iU0N_6iIF_ESF_sAxNoMpKeSWbc-u_hqX2CWT1cYBnguY1UTTDum3IueTImuqCuwr5qN2wPYST2cq1IPr6g?width=498&height=832&cropmode=none)
 * zoom to specific one
+![](https://iailqg.ch.files.1drv.com/y4mxD9DFVxdQMKONFewqHi7WI_Hr0y6Cdsg8HUPrOrKiehzRiuz4JkGSbU5WigdOhXv8gn9k1dJY20e6nNdlLvYnOhJ3uwPD1FNQRcep0IsxqpvDcLUpKrAnw06hzS6ohG99DizmFU1n-OKls6WzdUTBmJem02r2fZst02hpTUXRYebdDlAd6NOA-slvMJQs2ReedPAe0lgVXXdJxDffAOxSA?width=1920&height=1032&cropmode=none)
+![](https://iai6oa.ch.files.1drv.com/y4mjtybBCN_xHf8QjOZfDRhrvgzzIflsjIzts6GFxdpKIFTvNxfUOHzNN4V1IBXPiMFGHHaX4fq4jij7dxQBy0ga3dxPVnBJ_Ejss6n21mkDJO2vZ1jGlgCM_fKm993sRqfH1GgoyTdPh3HbHxWj13vxEz431Lf2G-LaOjQY1Bhu6DslJW6PdPEhzW8RCINYHdZjChTvh0vb4T98NljVbebqA?width=23&height=22&cropmode=none)
 * show distance between points
+![](https://xtkfca.ch.files.1drv.com/y4mbyQBcccpDXQYjrRWh_leNDanGk8Au68WBiBah6CRN9H9MWTQeBSTxCDTF8KsiMaQh3Z556DgG0Ha4D-d7p6HrsK9Wr15wsD6rRwLH-yNJqPzhcN_PHWKbtFQ3oEeXK0SdhdGrm4_8npDXIVtUmdDEhunNttC5pvKvWkNy7OBuqOmXm0qm4f6X5XdaBTC1Lvqlj_bN-0b-Z8FBUkeK3e1AQ?width=1920&height=1080&cropmode=none)
 * setup OSTN15
 * Copy files
+![](https://xtloeg.ch.files.1drv.com/y4mtoG5-D9KP0k3iys3s3c9QRaOhIqJtmSVAX3YFSaTh7YLy7azYPZpkYAXXqGH_IyEFoowsFhzC3ItI_-kPRpZBbBIgRcgswWWqZTyyfWOaytkqt0eUKzWJBZ6x6l1rwdBuVjGvEwfgRDUYimtSnhinV_cRLJDX6nst90urrjACGde8pOWGNGnU6BhERrgHZJLufTKVG4Z3OXeBs9Y56pqxQ?width=1920&height=1080&cropmode=none)
 * change settings
+![](https://xtisig.ch.files.1drv.com/y4m0mMdjO9AKM_r0SXIGLlh_zdvn8QAuucdjQSW7hL3nfu747zf73G8INituYsokkoC6i3JyP_bozhaxK_xlkyzkRnjya7WUGBsvWRmVpsWumSw2LXj4dqsPWY_Q6StCI38LH1RbMsBnpiJqRk70rRkwKaQp2N8YpNTGy1JLmx9TqUOC90b9kAGZAghgUVD94y4U5exmEJTj3kEJ_-aonVN6w?width=1920&height=1080&cropmode=none)
+![](https://xtktqg.ch.files.1drv.com/y4myozV7Kbwx6ZSB403zhYe57HbTQXCNbVUoT79avMg-ggL8cltk-9IKOTzQRXLh9LC8z6AT4cVwzny24jQ1mXicZ6tsj1vi1LZu4h9wwiHJFuaJVleDfrFn_5jRJvJ74_BoucJdlPKzIJLKl-rbzMYO_rzoJyQFKi01BF-zh12H5NrgJlykov6L6yxr309Xf5D8lUdQNu9WyTVqMmkcpq9Xg?width=1920&height=1080&cropmode=none)
+![](https://xtieqa.ch.files.1drv.com/y4mCVAOSoTa0d8WfEqVWimjOWTn66dnjTtOHqcAZssn8N45MI00BsrKgMI-FLnx2LjIVLr_2teoCjuz_mm3vKXofsurgl3dTy1hN_NbSigsJsR-kvCjoKRLscR6YjsUFcugyGPIZ17M8341WbtbxMeJn6W03n122pV3EU20IqrBjPtW9Ux8QMDM98Sn6WvHTl7GaLMCYJ1BF6UNhM5Wi7HXYA?width=1920&height=1080&cropmode=none)
+![](https://9xtfcq.ch.files.1drv.com/y4mwQLG0XrZdG5Gx66Pu6vIiyAOOOTqmywUuW1id3KIcSiHSKXKKtNnjREtnC2xG2Uf2k-ySTr2R757Rgcmw2b1e9h20MZYeZ5AIZy68_-vBYGyqZ-eyt98nJwbQ-D3f27kXkd1Od9adaesz82iMEoDGP5HkKLymbWIh_jFNXM7DVqRTyd8YwH3jlKSL1qd-A8ZRc1mGQPx0IAXqTTQrRU3aQ?width=1920&height=1080&cropmode=none)
 * change coordinate system to OSGB36
+![](https://jbfpiq.ch.files.1drv.com/y4mvgkkMyHngj9B8on0rkTS2HtRQDaIGDmBGVKCOoFxLqL_mpAOegqbWfKiTZhWaif3NUh2NB9oIfU-n3iyomX5x5ZEVp-BBMppb1vODTU1ccr-44lSymWRcevb11bJN_qy8DVBca5jTnPb-OpvMT58SzO2m4L7LJnzsqnsmahnwU7h9vHur1F-czJSOqtdBQO2mTjIszBKcNyJnMd8Zh7VkQ?width=111&height=32&cropmode=none)
+![](https://wgb1qw.ch.files.1drv.com/y4mKQIdyzC9PxQQOKVPKiNKIocVaGO4G4qYG_j2pgXBY4NiGpLJ6SzqONKWq_iLa2yISRnnK4seGE-Pkl-olsp-wgV16gb7uwnYZeFQ-HbP-RmRjQUv6BHw3XKerVIbcvoR-F8paPPtrPSh3eh0kVzDvxojeOZv2SjNTDgHR5kujo35SW-ga_X2IhtKnvMltQGUeWDsSF7__LBUgnH5Q8yqww?width=859&height=867&cropmode=none)
 * double click the ETRS89 layer and make sure to choose the same transformation
+![](https://wgbncq.ch.files.1drv.com/y4mq-2VN9Ekc2x3n1VsUU59gpak2oLEtJ8usU1sVc65e-x9aIYCkHs_SP0jD0VFk_7GB8iqsN2Hp3VQbIoC3F5d1g9PbK2sv2Ryottv5mGgaVBKpEPtM-BAu66gresfL_i2Lp1SKoQTw1vyPdQNxgYhpoq05ZSNh9R78doJK75w4jQk9OgAG3DnxFiPkLRNSAZY1d4NIVUAiMcAFxwtXl-FBw?width=1144&height=808&cropmode=none)
 * points should overlay each other now, zoom to make sure.
+![](https://xtjphw.ch.files.1drv.com/y4m0D7j0_zm28HEJttymPYKusEnpGQXS5EdZBkdzGhNlQmzx3agt9EaI_h39R-SzwwVE9Ixyg2ngkDl-kTRhLIdBFNGXoChEg1Pbh4C0CJTYbHx3RhvVxSrITVt4wg4F6bvrDIqgv66dDpC2RwYXsNvl-wls3i0MW3UFCvKnxfnQkJGSivQIwORI5YjPYwCVCSdse8_nbJG01yE5Enj6yzd7Q?width=1920&height=1080&cropmode=none)
 * check some others in the layer.
-
+![](https://jbdofq.ch.files.1drv.com/y4mM072BbXOrlv12uc3Y4crx5s26bY68egKAQqxjv90FZBazifuQ8FCx4UHBNb_PD7WovkrV04XABY3ipIyJhYpFruHZ-wkQzojb4_kX34XyZrPyV0LupbEb1ujrQO0i5jIcXhmigO4OviQnaYvNU6K5HUAwnul6H62ivyLUOl3AkE11pAM9_sAPayagUBXoXRYitjFYjnGBs0lmttlojYcLg?width=955&height=818&cropmode=none)
 ```diff
 - Critical to check a sample of data each time we have to make this transformation
 ```
