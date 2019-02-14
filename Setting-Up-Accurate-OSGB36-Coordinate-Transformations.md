@@ -70,19 +70,50 @@ To take advantage of the more accurate transformation model in QGIS, a few steps
 
 ![](https://xtisig.ch.files.1drv.com/y4m0mMdjO9AKM_r0SXIGLlh_zdvn8QAuucdjQSW7hL3nfu747zf73G8INituYsokkoC6i3JyP_bozhaxK_xlkyzkRnjya7WUGBsvWRmVpsWumSw2LXj4dqsPWY_Q6StCI38LH1RbMsBnpiJqRk70rRkwKaQp2N8YpNTGy1JLmx9TqUOC90b9kAGZAghgUVD94y4U5exmEJTj3kEJ_-aonVN6w?width=1920&height=1080&cropmode=none)
 
-* For **Source CRS**, click the **Coordinate Systems** icon. In the resulting window, type ``ETRS89`` in the **Filter** bar. Choose from the _Geographic Coordinate Systems_ sub menu, the ``ETRS89`` **Coordinate Reference System** with **Authority ID** ``ESPG:4528``
+* For **Source CRS**, click the **Coordinate Systems** icon. In the resulting window, type ``ETRS89`` in the **Filter** bar. Choose from the _Geographic Coordinate Systems_ sub menu, the ``ETRS89`` **Coordinate Reference System** with **Authority ID** ``ESPG:4258`` and click **Ok**.
 
 ![](https://xtktqg.ch.files.1drv.com/y4myozV7Kbwx6ZSB403zhYe57HbTQXCNbVUoT79avMg-ggL8cltk-9IKOTzQRXLh9LC8z6AT4cVwzny24jQ1mXicZ6tsj1vi1LZu4h9wwiHJFuaJVleDfrFn_5jRJvJ74_BoucJdlPKzIJLKl-rbzMYO_rzoJyQFKi01BF-zh12H5NrgJlykov6L6yxr309Xf5D8lUdQNu9WyTVqMmkcpq9Xg?width=1920&height=1080&cropmode=none)
+
+* For **Destination CRS**, click the **Coordinate Systems** icon. In the resulting window, type ``27700`` in the **Filter** bar. Choose from the _Projected Coordinate Systems > Transverse Mercator_ sub menu, the ``OSGB 1936 / British National Grid`` **Coordinate Reference System** with **Authority ID** ``ESPG:27700`` and click **Ok**.
+
 ![](https://xtieqa.ch.files.1drv.com/y4mCVAOSoTa0d8WfEqVWimjOWTn66dnjTtOHqcAZssn8N45MI00BsrKgMI-FLnx2LjIVLr_2teoCjuz_mm3vKXofsurgl3dTy1hN_NbSigsJsR-kvCjoKRLscR6YjsUFcugyGPIZ17M8341WbtbxMeJn6W03n122pV3EU20IqrBjPtW9Ux8QMDM98Sn6WvHTl7GaLMCYJ1BF6UNhM5Wi7HXYA?width=1920&height=1080&cropmode=none)
+
+* You will then be presented with a list of transformation options in the window.
+* Tick the **Hide Deprecated** option to remove older transformations no longer in use.
+* From the list select the option that matches the one highlighted in the image below.  
+**Source Transformation** ``+towgs84=0,0,0``  
+**Destination Transformation** ``+nadgrids=OSTN15_NTv2_OSGBtoETRS.gsb``
+
 ![](https://9xtfcq.ch.files.1drv.com/y4mwQLG0XrZdG5Gx66Pu6vIiyAOOOTqmywUuW1id3KIcSiHSKXKKtNnjREtnC2xG2Uf2k-ySTr2R757Rgcmw2b1e9h20MZYeZ5AIZy68_-vBYGyqZ-eyt98nJwbQ-D3f27kXkd1Od9adaesz82iMEoDGP5HkKLymbWIh_jFNXM7DVqRTyd8YwH3jlKSL1qd-A8ZRc1mGQPx0IAXqTTQrRU3aQ?width=1920&height=1080&cropmode=none)
-* change coordinate system to OSGB36
-![](https://jbfpiq.ch.files.1drv.com/y4mvgkkMyHngj9B8on0rkTS2HtRQDaIGDmBGVKCOoFxLqL_mpAOegqbWfKiTZhWaif3NUh2NB9oIfU-n3iyomX5x5ZEVp-BBMppb1vODTU1ccr-44lSymWRcevb11bJN_qy8DVBca5jTnPb-OpvMT58SzO2m4L7LJnzsqnsmahnwU7h9vHur1F-czJSOqtdBQO2mTjIszBKcNyJnMd8Zh7VkQ?width=111&height=32&cropmode=none)
+
+* We now want to change the coordinate system to OSGB 1936 to better match our data. We can do this by clicking the **Current CRS:** button in the bottom right of the program ![](https://jbfpiq.ch.files.1drv.com/y4mvgkkMyHngj9B8on0rkTS2HtRQDaIGDmBGVKCOoFxLqL_mpAOegqbWfKiTZhWaif3NUh2NB9oIfU-n3iyomX5x5ZEVp-BBMppb1vODTU1ccr-44lSymWRcevb11bJN_qy8DVBca5jTnPb-OpvMT58SzO2m4L7LJnzsqnsmahnwU7h9vHur1F-czJSOqtdBQO2mTjIszBKcNyJnMd8Zh7VkQ?width=111&height=32&cropmode=none).
+* This brings up a window similar to the ones we have seen above. In the **filter** bar, type ``27700`` and select ``OSGB 1936 / British National Grid`` **Coordinate Reference System** with **Authority ID** ``ESPG:27700`` as before and click **OK**
+```diff
++ You may find this choice will show up in the Recently used coordinate reference systems menu.
+```
+
 ![](https://wgb1qw.ch.files.1drv.com/y4mKQIdyzC9PxQQOKVPKiNKIocVaGO4G4qYG_j2pgXBY4NiGpLJ6SzqONKWq_iLa2yISRnnK4seGE-Pkl-olsp-wgV16gb7uwnYZeFQ-HbP-RmRjQUv6BHw3XKerVIbcvoR-F8paPPtrPSh3eh0kVzDvxojeOZv2SjNTDgHR5kujo35SW-ga_X2IhtKnvMltQGUeWDsSF7__LBUgnH5Q8yqww?width=859&height=867&cropmode=none)
-* double click the ETRS89 layer and make sure to choose the same transformation
+
+* You may get presented with the following window. Each time you change the coordinate reference system, any layers that do not have the same projection, will present you with a choice of which transformation to use. If the **Source CRS** is either ``ETRS89`` or ``WGS86`` and the **Destination CRS** is ``OSGB 1936 / British National Grid`` then use the option  
+**Source Transformation** ``+towgs84=0,0,0``  
+**Destination Transformation** ``+nadgrids=OSTN15_NTv2_OSGBtoETRS.gsb``
+```diff
++ As we can save the default transformation for specific CRS transformations, we may decide to choose the defaults for a number of common scenarios.
+```
 ![](https://wgbncq.ch.files.1drv.com/y4mq-2VN9Ekc2x3n1VsUU59gpak2oLEtJ8usU1sVc65e-x9aIYCkHs_SP0jD0VFk_7GB8iqsN2Hp3VQbIoC3F5d1g9PbK2sv2Ryottv5mGgaVBKpEPtM-BAu66gresfL_i2Lp1SKoQTw1vyPdQNxgYhpoq05ZSNh9R78doJK75w4jQk9OgAG3DnxFiPkLRNSAZY1d4NIVUAiMcAFxwtXl-FBw?width=1144&height=808&cropmode=none)
-* points should overlay each other now, zoom to make sure.
+
+* Double click on the ``osnet_etrs`` layer. You should be presented with the same window as the step above. Using the same options select the correct transformation.
+
+![](https://wgbncq.ch.files.1drv.com/y4mq-2VN9Ekc2x3n1VsUU59gpak2oLEtJ8usU1sVc65e-x9aIYCkHs_SP0jD0VFk_7GB8iqsN2Hp3VQbIoC3F5d1g9PbK2sv2Ryottv5mGgaVBKpEPtM-BAu66gresfL_i2Lp1SKoQTw1vyPdQNxgYhpoq05ZSNh9R78doJK75w4jQk9OgAG3DnxFiPkLRNSAZY1d4NIVUAiMcAFxwtXl-FBw?width=1144&height=808&cropmode=none)
+
+* The settings window will open after this. Just click the **OK** button to close it.
+* You should now see that both ``osnet_etrs`` and ``osnet_osgb`` layers lie over the top of each other.
+* Zoom into the points and you should see that the distance between the points is now ~1mm.
+
 ![](https://xtjphw.ch.files.1drv.com/y4m0D7j0_zm28HEJttymPYKusEnpGQXS5EdZBkdzGhNlQmzx3agt9EaI_h39R-SzwwVE9Ixyg2ngkDl-kTRhLIdBFNGXoChEg1Pbh4C0CJTYbHx3RhvVxSrITVt4wg4F6bvrDIqgv66dDpC2RwYXsNvl-wls3i0MW3UFCvKnxfnQkJGSivQIwORI5YjPYwCVCSdse8_nbJG01yE5Enj6yzd7Q?width=1920&height=1080&cropmode=none)
-* check some others in the layer.
+
+* To be certain check some of the other points in the layer.
+
 ![](https://jbdofq.ch.files.1drv.com/y4mM072BbXOrlv12uc3Y4crx5s26bY68egKAQqxjv90FZBazifuQ8FCx4UHBNb_PD7WovkrV04XABY3ipIyJhYpFruHZ-wkQzojb4_kX34XyZrPyV0LupbEb1ujrQO0i5jIcXhmigO4OviQnaYvNU6K5HUAwnul6H62ivyLUOl3AkE11pAM9_sAPayagUBXoXRYitjFYjnGBs0lmttlojYcLg?width=955&height=818&cropmode=none)
 ```diff
 - Critical to check a sample of data each time we have to make this transformation
