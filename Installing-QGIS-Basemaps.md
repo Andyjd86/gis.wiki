@@ -1,11 +1,17 @@
 ```diff
 - Please note, there are specific rules to follow when using Basemaps in Project Reports.
 ```
+
+***
+
 ```diff
 + After installation, a number of files are required to set up several aspects of QGIS ready for production use. 
 + All the files required are ready to download from the <> Code section of this repository.  
 + If you have already done this, please move on to the next step.
 ```
+
+***
+
 * Open the ``<> Code`` section of the [GIS Repository](https://github.com/Andyjd86/gis).
 * Click on **Clone or Download** and choose the **Download ZIP** option.
 
