@@ -6,9 +6,9 @@ There is some more detailed information in the following PDF files.
 
 ***
 ```diff
-+ After installation, a number of files are required to set up several aspects of QGIS ready for production use. 
-+ All the files required are ready to download from the <> Code section of this repository.
-+ If you have already done this, please move on to the next step.
++ After installation, a number of files are required to set up several aspects of QGIS 
++ ready for production use. All of the files required are ready to download from the <> Code 
++ section of this repository. If you have already done this, please move on to the next step.
 ```
 ***
 
