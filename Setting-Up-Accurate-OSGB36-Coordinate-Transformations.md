@@ -1,21 +1,58 @@
-* Links to OS and why there is the need  
+To understand why Great Britain has a new transformation model called OSTN15 please see the Ordnance Survey blog post titled [Why the updated transformation model?](https://www.ordnancesurvey.co.uk/blog/2016/09/ostn15-new-geoid-britain/)  
+
+There is some more detailed information in the following PDF files.  
 [A Guide to Coordinate Systems in Great Britain](https://github.com/Andyjd86/gis/blob/master/A_Guide_to_Coordinate_Systems_in_Great_Britain.pdf)  
 [Transformations and OSGM15 - User Guide](https://github.com/Andyjd86/gis/blob/master/Transformations_and_OSGM15_User_Guide.pdf)
 
-* Installation instructions
-* connect to spatialite
-![](https://ialvfa.ch.files.1drv.com/y4msjRmne_D2124z2TcfsN5_guOfqUVWzVSkFGHd2_QEFUKYlvEf7AQpCGFy5WPQDNLaQe5o40WRAdN7vk34BlaHFQc9C9u2EIEog7cRu-ZwXd8xsUukrJVt1Vh84RW5oZ5u4URyu7ZYGn1QdQtDxOIHgQTLOItZXxz0n53QBwoPf5Beh9dXYXfpbB-rMaIUcAscS9URDnnKCIeq4fg4gvuNA?width=33&height=31&cropmode=none)
+***
+```diff
++ After installation, a number of files are required to set up several aspects of QGIS ready for production use. 
++ All the files required are ready to download from the <> Code section of this repository.
++ If you have already done this, please move on to the next step.
+```
+***
+
+To take advantage of the more accurate transformation model in QGIS, a few steps need to be implemented.
+
+* If not already open, open QGIS 3.4 and start a new map view.
+* Add a basemap. Click and drag the ``Google Satellite`` basemap to the Layer Panel or right click the basemap and choose **Add selected layers to canvas**.
+* Click on the **Data Source Manager** button ![](https://ialvfa.ch.files.1drv.com/y4msjRmne_D2124z2TcfsN5_guOfqUVWzVSkFGHd2_QEFUKYlvEf7AQpCGFy5WPQDNLaQe5o40WRAdN7vk34BlaHFQc9C9u2EIEog7cRu-ZwXd8xsUukrJVt1Vh84RW5oZ5u4URyu7ZYGn1QdQtDxOIHgQTLOItZXxz0n53QBwoPf5Beh9dXYXfpbB-rMaIUcAscS9URDnnKCIeq4fg4gvuNA?width=33&height=31&cropmode=none) to bring up the following window.  
+
 ![](https://iajb5w.ch.files.1drv.com/y4msbaNXACZdawFGn04KUZeH_LVPl21XbysSHHSRBKQf_Lzq3Ke8lzuDdRG6X2XW54iXs71EMfi6I_BxmI2gU9o3pXKhXROh0GYHSiIDEVbuQSyW1Ql6KjW1D5_bagvKLxNnrCVnPU4cgfdyntLpvz62aOZuXKg5pr-6dI9s_fFTS00g-cbh20kmVKcORz2QCaxhrlR6ArM-IU9802aqtTqOg?width=1002&height=687&cropmode=none)
-* add layers
+
+* Click on the **SpatiaLite** option in the left panel.
+* In the connections window, click **New**.
+* Browse to the location of the downloaded files and choose ``osgb_calibration.sqlite`` and click **Open**.
+* If the layers do not show up, please click **Connect**. You should then see a number of layers listed, as in the table below.  
+
 ![](https://wgaqda.ch.files.1drv.com/y4mezv-1-4TFWOPexo7OIMr7lpvsEjUiKIYyYgWPEPmQp58Kjv-7w_iES-VDBvBuK--vPLEyOYcemfzxS2uRYnsiaZ1VlB-ZLwoyOoHj8ZsP-RF7dTS_-_V4NdpLGt-TOEgSrz7ecCFGvdLjoAlPP2DT7JUemdnzSH5Sr4GQTKo493fLib03J8Z7Cih3Vfm_8v3i4GsP3oatz1iQA5VDwunxQ?width=1002&height=687&cropmode=none)
-* open attribute table
-![](https://ialcww.ch.files.1drv.com/y4mqFK71isZrSlQuIYDDVcKLzN38EVr-F_2152Fx3fWefAR3EccVKaH3es0lqw16FhaEJbGPa1oYQ928jMDGJ6WsWJ5SD_Oj_qlpwCZdPSf9WdNWHLce5FtrIM0Yp7NipBjOjSpXabumSn9wT5jMAtBxnxzin26OJGXOMaHTKUm-wO20i-wBn3LV4fk06_IehisoYcAobUY-5i7UwqUlqOPEQ?width=33&height=33&cropmode=none)
+
+```diff
++ The information in this layer is derived from the OS reference stations, each of which are accurately defined
++ to both OSGB36 and ETRS89 coordinate systems. Therefore each of the points are at the same location per station.
+```
+
+* Select both ``osnet_etrs`` and ``osnet_osgb`` and click **Add** to add them to the layers pane on your map.
+* Click **Close** to close the **Data Source Manager**.
+
+***
+
+* Open the ``osnet_osgb`` layer attribute table, either by selecting the **Open Attribute Table** icon on the toolbar ![](https://ialcww.ch.files.1drv.com/y4mqFK71isZrSlQuIYDDVcKLzN38EVr-F_2152Fx3fWefAR3EccVKaH3es0lqw16FhaEJbGPa1oYQ928jMDGJ6WsWJ5SD_Oj_qlpwCZdPSf9WdNWHLce5FtrIM0Yp7NipBjOjSpXabumSn9wT5jMAtBxnxzin26OJGXOMaHTKUm-wO20i-wBn3LV4fk06_IehisoYcAobUY-5i7UwqUlqOPEQ?width=33&height=33&cropmode=none), or by right clicking on the layer and selecting **Open Attribute Table**.  
+
 ![](https://iaj30a.ch.files.1drv.com/y4mzhm41yrq4Hh13B0B8zsmEIVf_wA5ilVDNh9mYCHYO5BOayO8yh69Ih_RL0VBgGi6qRq_2m2tG6M2hi_efp6ky0rUHMb-29Vbse1QBlTc6vYTztg_VksihM092cfy7XbjxI8iU0N_6iIF_ESF_sAxNoMpKeSWbc-u_hqX2CWT1cYBnguY1UTTDum3IueTImuqCuwr5qN2wPYST2cq1IPr6g?width=498&height=832&cropmode=none)
-* zoom to specific one
+
+* In the attribute table, scroll down and select the record with ``id:32 | Stn ID:DUNG``.  
+
 ![](https://iailqg.ch.files.1drv.com/y4mxD9DFVxdQMKONFewqHi7WI_Hr0y6Cdsg8HUPrOrKiehzRiuz4JkGSbU5WigdOhXv8gn9k1dJY20e6nNdlLvYnOhJ3uwPD1FNQRcep0IsxqpvDcLUpKrAnw06hzS6ohG99DizmFU1n-OKls6WzdUTBmJem02r2fZst02hpTUXRYebdDlAd6NOA-slvMJQs2ReedPAe0lgVXXdJxDffAOxSA?width=1920&height=1032&cropmode=none)
-![](https://iai6oa.ch.files.1drv.com/y4mjtybBCN_xHf8QjOZfDRhrvgzzIflsjIzts6GFxdpKIFTvNxfUOHzNN4V1IBXPiMFGHHaX4fq4jij7dxQBy0ga3dxPVnBJ_Ejss6n21mkDJO2vZ1jGlgCM_fKm993sRqfH1GgoyTdPh3HbHxWj13vxEz431Lf2G-LaOjQY1Bhu6DslJW6PdPEhzW8RCINYHdZjChTvh0vb4T98NljVbebqA?width=23&height=22&cropmode=none)
-* show distance between points
+
+* Zoom to the selection on the map using the **Zoom to Selected Layer** tool ![](https://iai6oa.ch.files.1drv.com/y4mjtybBCN_xHf8QjOZfDRhrvgzzIflsjIzts6GFxdpKIFTvNxfUOHzNN4V1IBXPiMFGHHaX4fq4jij7dxQBy0ga3dxPVnBJ_Ejss6n21mkDJO2vZ1jGlgCM_fKm993sRqfH1GgoyTdPh3HbHxWj13vxEz431Lf2G-LaOjQY1Bhu6DslJW6PdPEhzW8RCINYHdZjChTvh0vb4T98NljVbebqA?width=23&height=22&cropmode=none).
+
+* Using the default transormation models you should see that there is approximately 2.5 metres between the two points.  
+
 ![](https://xtkfca.ch.files.1drv.com/y4mbyQBcccpDXQYjrRWh_leNDanGk8Au68WBiBah6CRN9H9MWTQeBSTxCDTF8KsiMaQh3Z556DgG0Ha4D-d7p6HrsK9Wr15wsD6rRwLH-yNJqPzhcN_PHWKbtFQ3oEeXK0SdhdGrm4_8npDXIVtUmdDEhunNttC5pvKvWkNy7OBuqOmXm0qm4f6X5XdaBTC1Lvqlj_bN-0b-Z8FBUkeK3e1AQ?width=1920&height=1080&cropmode=none)
+
+***
+
 * setup OSTN15
 * Copy files
 ![](https://xtloeg.ch.files.1drv.com/y4mtoG5-D9KP0k3iys3s3c9QRaOhIqJtmSVAX3YFSaTh7YLy7azYPZpkYAXXqGH_IyEFoowsFhzC3ItI_-kPRpZBbBIgRcgswWWqZTyyfWOaytkqt0eUKzWJBZ6x6l1rwdBuVjGvEwfgRDUYimtSnhinV_cRLJDX6nst90urrjACGde8pOWGNGnU6BhERrgHZJLufTKVG4Z3OXeBs9Y56pqxQ?width=1920&height=1080&cropmode=none)
