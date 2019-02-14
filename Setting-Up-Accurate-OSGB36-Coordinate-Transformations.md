@@ -1,4 +1,7 @@
-* Links to OS and why there is the need
+* Links to OS and why there is the need  
+[A Guide to Coordinate Systems in Great Britain](https://github.com/Andyjd86/gis/blob/master/A_Guide_to_Coordinate_Systems_in_Great_Britain.pdf)  
+[Transformations and OSGM15 - User Guide](https://github.com/Andyjd86/gis/blob/master/Transformations_and_OSGM15_User_Guide.pdf)
+
 * Installation instructions
 * connect to spatialite
 ![](https://ialvfa.ch.files.1drv.com/y4msjRmne_D2124z2TcfsN5_guOfqUVWzVSkFGHd2_QEFUKYlvEf7AQpCGFy5WPQDNLaQe5o40WRAdN7vk34BlaHFQc9C9u2EIEog7cRu-ZwXd8xsUukrJVt1Vh84RW5oZ5u4URyu7ZYGn1QdQtDxOIHgQTLOItZXxz0n53QBwoPf5Beh9dXYXfpbB-rMaIUcAscS9URDnnKCIeq4fg4gvuNA?width=33&height=31&cropmode=none)
