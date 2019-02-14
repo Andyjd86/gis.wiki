@@ -7,8 +7,9 @@ There is some more detailed information in the following PDF files.
 ***
 ```diff
 + After installation, a number of files are required to set up several aspects of QGIS 
-+ ready for production use. All of the files required are ready to download from the <> Code 
-+ section of this repository. If you have already done this, please move on to the next step.
++ ready for production use. All of the files required are ready to download from the 
++ <> Code section of this repository. 
++ If you have already done this, please move on to the next step.
 ```
 ***
 
@@ -28,8 +29,9 @@ To take advantage of the more accurate transformation model in QGIS, a few steps
 ![](https://wgaqda.ch.files.1drv.com/y4mezv-1-4TFWOPexo7OIMr7lpvsEjUiKIYyYgWPEPmQp58Kjv-7w_iES-VDBvBuK--vPLEyOYcemfzxS2uRYnsiaZ1VlB-ZLwoyOoHj8ZsP-RF7dTS_-_V4NdpLGt-TOEgSrz7ecCFGvdLjoAlPP2DT7JUemdnzSH5Sr4GQTKo493fLib03J8Z7Cih3Vfm_8v3i4GsP3oatz1iQA5VDwunxQ?width=1002&height=687&cropmode=none)
 
 ```diff
-+ The information in this layer is derived from the OS reference stations, each of which are accurately defined
-+ to both OSGB36 and ETRS89 coordinate systems. Therefore each of the points are at the same location per station.
++ The information in this layer is derived from the OS reference stations, each of which 
++ are accurately defined to both OSGB36 and ETRS89 coordinate systems. 
++ Therefore each of the points is at the same location per station.
 ```
 
 * Select both ``osnet_etrs`` and ``osnet_osgb`` and click **Add** to add them to the layers pane on your map.
