@@ -55,11 +55,23 @@ To take advantage of the more accurate transformation model in QGIS, a few steps
 
 ***
 
-* setup OSTN15
-* Copy files
+* **In Windows Explorer** navigate to the location for the downloaded files. In another window navigate to ``C:\OSGeo4W64\share\proj``.
+* Copy all three of the following files into ``C:\OSGeo4W64\share\proj``.
+``OSTN02_NTv2.gsb``
+``OSTN15_NTv2_ETRStoOSGB.gsb``
+``OSTN15_NTv2_OSGBtoETRS.gsb``
+
 ![](https://xtloeg.ch.files.1drv.com/y4mtoG5-D9KP0k3iys3s3c9QRaOhIqJtmSVAX3YFSaTh7YLy7azYPZpkYAXXqGH_IyEFoowsFhzC3ItI_-kPRpZBbBIgRcgswWWqZTyyfWOaytkqt0eUKzWJBZ6x6l1rwdBuVjGvEwfgRDUYimtSnhinV_cRLJDX6nst90urrjACGde8pOWGNGnU6BhERrgHZJLufTKVG4Z3OXeBs9Y56pqxQ?width=1920&height=1080&cropmode=none)
-* change settings
+
+* Back in QGIS open **Settings > Options** from the menu bar.
+* Select **CRS** in the left pane.
+* In the **Default datum transformations** menu, tick **Ask for datum transformation if several are available**.
+* In the **Enter default datum transformation which will be used in any newly created project** menu, click the green + icon.
+
 ![](https://xtisig.ch.files.1drv.com/y4m0mMdjO9AKM_r0SXIGLlh_zdvn8QAuucdjQSW7hL3nfu747zf73G8INituYsokkoC6i3JyP_bozhaxK_xlkyzkRnjya7WUGBsvWRmVpsWumSw2LXj4dqsPWY_Q6StCI38LH1RbMsBnpiJqRk70rRkwKaQp2N8YpNTGy1JLmx9TqUOC90b9kAGZAghgUVD94y4U5exmEJTj3kEJ_-aonVN6w?width=1920&height=1080&cropmode=none)
+
+* For **Source CRS**, click the **Coordinate Systems** icon. In the resulting window, type ``ETRS89`` in the **Filter** bar. Choose from the _Geographic Coordinate Systems_ sub menu, the ``ETRS89`` **Coordinate Reference System** with **Authority ID** ``ESPG:4528``
+
 ![](https://xtktqg.ch.files.1drv.com/y4myozV7Kbwx6ZSB403zhYe57HbTQXCNbVUoT79avMg-ggL8cltk-9IKOTzQRXLh9LC8z6AT4cVwzny24jQ1mXicZ6tsj1vi1LZu4h9wwiHJFuaJVleDfrFn_5jRJvJ74_BoucJdlPKzIJLKl-rbzMYO_rzoJyQFKi01BF-zh12H5NrgJlykov6L6yxr309Xf5D8lUdQNu9WyTVqMmkcpq9Xg?width=1920&height=1080&cropmode=none)
 ![](https://xtieqa.ch.files.1drv.com/y4mCVAOSoTa0d8WfEqVWimjOWTn66dnjTtOHqcAZssn8N45MI00BsrKgMI-FLnx2LjIVLr_2teoCjuz_mm3vKXofsurgl3dTy1hN_NbSigsJsR-kvCjoKRLscR6YjsUFcugyGPIZ17M8341WbtbxMeJn6W03n122pV3EU20IqrBjPtW9Ux8QMDM98Sn6WvHTl7GaLMCYJ1BF6UNhM5Wi7HXYA?width=1920&height=1080&cropmode=none)
 ![](https://9xtfcq.ch.files.1drv.com/y4mwQLG0XrZdG5Gx66Pu6vIiyAOOOTqmywUuW1id3KIcSiHSKXKKtNnjREtnC2xG2Uf2k-ySTr2R757Rgcmw2b1e9h20MZYeZ5AIZy68_-vBYGyqZ-eyt98nJwbQ-D3f27kXkd1Od9adaesz82iMEoDGP5HkKLymbWIh_jFNXM7DVqRTyd8YwH3jlKSL1qd-A8ZRc1mGQPx0IAXqTTQrRU3aQ?width=1920&height=1080&cropmode=none)
