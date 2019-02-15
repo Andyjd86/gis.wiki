@@ -1,3 +1,5 @@
+The default transformation for OSGB36 in QGIS 3.4 is not accurate enough for our needs. Depending on where your data is in the country, there could be a 2-3 metre difference between ETRS89 and OSGB36 when reprojecting. The Ordnance Survey introduced a more accurate method of transforming these coordinates using accurately measured base stations. The most up to date version of this is called OSTN15 (replacing OSTN02). This is what we will be using in QGIS to gain a better reprojection accuracy.
+
 To understand why Great Britain has a new transformation model called OSTN15 please see the Ordnance Survey blog post titled [Why the updated transformation model?](https://www.ordnancesurvey.co.uk/blog/2016/09/ostn15-new-geoid-britain/)  
 
 There is some more detailed information in the following PDF files.  
@@ -136,7 +138,24 @@ To take advantage of the more accurate transformation model in QGIS, a few steps
 
 ![](https://jbdofq.ch.files.1drv.com/y4mM072BbXOrlv12uc3Y4crx5s26bY68egKAQqxjv90FZBazifuQ8FCx4UHBNb_PD7WovkrV04XABY3ipIyJhYpFruHZ-wkQzojb4_kX34XyZrPyV0LupbEb1ujrQO0i5jIcXhmigO4OviQnaYvNU6K5HUAwnul6H62ivyLUOl3AkE11pAM9_sAPayagUBXoXRYitjFYjnGBs0lmttlojYcLg?width=955&height=818&cropmode=none)
 
-* Need to add a bit about checking the transformation tool here!
+***
+
+* The last step to ensure that QGIS is using the correct transformation model, is to reproject each of the layers into their opposing coordinate systems.
+* Firstly click on the ``osnet_etrs`` layer in the **Layer Panel**. Then zoom back into one of the base stations so that you can see both points.
+* If the **Processing Toolbox** is not yet open on the right-hand side, click the **Process Toolbox** button ![](https://yuevng.ch.files.1drv.com/y4m2axzccOvv993r1eQdivj2NKEdNXyCp9bkrE4u-VoeuKtEc7O_jd0zyPaCwqVkHexyDIdrjn2mkcXnx_SkhMm0L3P4OMOe2u-sP0oFgfju8o72oiSyAGgVN7-PHYkHjPaXwkLewo9ZatxE8rhKA7h3HQmY_NIt6YUIPTAotOUfW8IxugzMCBN7zUXbERPxydrprcOGuphwaONxP-xnYwdgA?width=31&height=30&cropmode=none) on the toolbar, or from the menu click **Processing > Toolbox**.
+* In the **Processing Toolbox**, type in the **Search** bar ``reproject``.
+
+![](https://yucukg.ch.files.1drv.com/y4miaydmB6nODxLWX1K9LDyk7h4Yh083ZA4qLeT47OMUNPlc0x1VKuPSR43EdMgJUiwY4oj53Gm92YXldlzQ9OGGPbJiqssKRlK89j9yrGwdViCILLIaFwYjQb7EnEcXyO9bU1SO6pw3F7RE_zBfJPcQrZaAi9CLb8BCVMmjFF_LDWqK6us4ktc2ceIfZkgV7TnCGDQ0fB_RQD8CS0hF_iD7w?width=2560&height=1032&cropmode=none)
+
+* From the resulting choices under _Vector general_ select and double click ``Reproject layer``.
+
+![](https://yud5tq.ch.files.1drv.com/y4mcyfhAKFKLBpdElej3TN20Obz-UPb0IG0DgjOW8RftXz8faG2gD5cAWr2Ad206HSAFsAwRsXEui4JsWhj3Yg96eiB4Kaw7stig3Mt4y35bcs6cAN2KuzttPjWTw-Kq--ORSSHy5WaC--tNBxk0eW_KjUhbUVr_GBBW84IQ4fR4jEpY_l4xQwjF173G5zt__GY3ioFq9PuW6pZ77PPP84WOA?width=1561&height=643&cropmode=none)
+
+* 
+
+![](https://yudkew.ch.files.1drv.com/y4mdrmq4QApQHKlrGmLKRf1NjjLm3VR5SceeOaQa8WD6jjQhy0Hw_usvFpw09W9CreaX0b5JqVfr1A-DF0bWwTXRTh79BqZCBTbB8cZ-uI7_S4kW9qxwpi9FU128NT846cqd47ULlyLJUNarx4p73n17MYmfj0Sj0DRkcZ11Eyn3Q51dTuUf_FGylq3Y7C55WsIzlc4YQqcbfEJ3n_K0tecRg?width=1561&height=643&cropmode=none)
+
+![](https://yucbcq.ch.files.1drv.com/y4mPV4nGyYhWUwZN5cefqzN0-hrqqNmXzhg2xvQzPZcynwElKnNKqjB4SClgGafaxY7cxUBeLi2PIgsYRF6u_XHOken9WkYSn9rKE53i7PyA5-zKgdvn8DjgA6K-yxzEwGHVatTOfeIym2s_EiO4DxzI0fh9_VHrZ-dkvvzp4MhTxHyy65dFFDmTbtnclzbHe3QksU1oK9S3NSAYyKBeP1jfQ?width=2560&height=1032&cropmode=none)
 
 ```diff
 - It is critical that for each project using this method we manually check 
