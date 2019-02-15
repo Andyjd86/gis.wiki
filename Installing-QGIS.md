@@ -88,3 +88,5 @@ _Typically ``http://osgeo4w-oslandia.com`` is reliable_
 * Choose the option **I want a clean start. Don't import my QGIS 2 settings.** and click **Let's get started!**.
 
 ![QGIS Installation Part 16](https://9xtykg.ch.files.1drv.com/y4m6T43hWVuhCmvQDK-i7r6WK5rU3ypBLHslGkt8pavFxylUDaoxxsy8K3v1CE-o089IgnfXCE-SM2s0riwxUGb-aiQfOBRQyobjzfVUUlYjP0usL6X1Jmlg9LE4RvbRvwtBqD-DAO3dlJczwkWogNw0VxNenuU7BUiW7jUXI9eFxaD6Gy3rIbr5aL83eptvpd0Jf7DDZOfytU7SXePsuzPqA?width=1920&height=1080&cropmode=none)
+
+Once QGIS has loaded, move on to [setting up the basemaps.](https://github.com/Andyjd86/gis/wiki/Installing-QGIS-Basemaps)
