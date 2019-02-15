@@ -15,6 +15,8 @@ I think that it also makes sense to combine both the Slack channels for QGIS and
 
 This hopefully will serve as a starting point for cross company collaboration, advertising Infrastructures services to the company and getting a more cohesive approach to the use of GIS. I think that this approach is also useful for other technologies, such as BIM and Databases.
 
+Please start by [installing QGIS.](https://github.com/Andyjd86/gis/wiki/Installing-QGIS)
+
 ```diff
 + Any feedback will be grateful.
 + Thanks, Andy
