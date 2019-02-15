@@ -147,13 +147,27 @@ To take advantage of the more accurate transformation model in QGIS, a few steps
 
 ![](https://yucukg.ch.files.1drv.com/y4miaydmB6nODxLWX1K9LDyk7h4Yh083ZA4qLeT47OMUNPlc0x1VKuPSR43EdMgJUiwY4oj53Gm92YXldlzQ9OGGPbJiqssKRlK89j9yrGwdViCILLIaFwYjQb7EnEcXyO9bU1SO6pw3F7RE_zBfJPcQrZaAi9CLb8BCVMmjFF_LDWqK6us4ktc2ceIfZkgV7TnCGDQ0fB_RQD8CS0hF_iD7w?width=2560&height=1032&cropmode=none)
 
-* From the resulting choices under _Vector general_ select and double click ``Reproject layer``.
+* From the resulting choices under _Vector general_ select and double click ``Reproject layer``. 
+* You will be presented with the following dialog window. Fill in the options as shown and click **Run**.  
+**Input layer**: ``osnet_etrs [ESPG:4258]``  
+**Target CRS**: ``Project CRS: ESPG:27700 - OSGB 1936 / British National Grid``  
+**Reprojected**: ``etrs_to_osgb_test``  
+**Open output file after running the algorithm**: Ticked.
 
 ![](https://yud5tq.ch.files.1drv.com/y4mcyfhAKFKLBpdElej3TN20Obz-UPb0IG0DgjOW8RftXz8faG2gD5cAWr2Ad206HSAFsAwRsXEui4JsWhj3Yg96eiB4Kaw7stig3Mt4y35bcs6cAN2KuzttPjWTw-Kq--ORSSHy5WaC--tNBxk0eW_KjUhbUVr_GBBW84IQ4fR4jEpY_l4xQwjF173G5zt__GY3ioFq9PuW6pZ77PPP84WOA?width=1561&height=643&cropmode=none)
 
-* 
+* Once the algorithm has completed, click back on the **Parameters** tab and run the same process, but this time using the opposite settings, as shown below.  
+**Input layer**: ``osnet_osgb [ESPG:27700]``  
+**Target CRS**: ``ESPG:4258 - ETRS89``  
+**Reprojected**: ``osgb_to_etrs_test``  
+**Open output file after running the algorithm**: Ticked.
 
 ![](https://yudkew.ch.files.1drv.com/y4mdrmq4QApQHKlrGmLKRf1NjjLm3VR5SceeOaQa8WD6jjQhy0Hw_usvFpw09W9CreaX0b5JqVfr1A-DF0bWwTXRTh79BqZCBTbB8cZ-uI7_S4kW9qxwpi9FU128NT846cqd47ULlyLJUNarx4p73n17MYmfj0Sj0DRkcZ11Eyn3Q51dTuUf_FGylq3Y7C55WsIzlc4YQqcbfEJ3n_K0tecRg?width=1561&height=643&cropmode=none)
+
+* After the algorith has run, click **Close**.
+* You can see the results in the main window. The key thing to look at, is whether the two new points are reprojected within a few mm of each other. 
+* What you will typically find is that the reprojected point will sit on top of the point it originated from, rather than being reprojected over the top of the point with the matching coordinate system.
+* As these are within a few mm of each other this is within the error tolerance expected, and well within project level tolerances. 
 
 ![](https://yucbcq.ch.files.1drv.com/y4mPV4nGyYhWUwZN5cefqzN0-hrqqNmXzhg2xvQzPZcynwElKnNKqjB4SClgGafaxY7cxUBeLi2PIgsYRF6u_XHOken9WkYSn9rKE53i7PyA5-zKgdvn8DjgA6K-yxzEwGHVatTOfeIym2s_EiO4DxzI0fh9_VHrZ-dkvvzp4MhTxHyy65dFFDmTbtnclzbHe3QksU1oK9S3NSAYyKBeP1jfQ?width=2560&height=1032&cropmode=none)
 
