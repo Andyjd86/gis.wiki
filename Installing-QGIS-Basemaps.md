@@ -39,3 +39,5 @@
 * To add a Basemap, click and drag one to the **Layer Panel** or right click the Basemap and choose **Add selected layers to canvas**.
 
 ![QGIS Layer Panel](https://wgdmqa.ch.files.1drv.com/y4mdCGebtGQTU8JJRBEuqX4xKOEtL6h_yVxWG6KcUb8qNJ0p9ICU1mEySjtadHcDP37XG3-cIcOZ_cyXp8CThX7H5ukCLiri2_xuP92jypR2D8w7qMMDIuTKnEBjkya6Uhi5oer3y8kr-h4CAze5Yv2bRhOoUJiVWpUibqyOON54O8hfhqKYItkRrIjwGrf5Qkyy-MYQFwQrRTWaqhuDyHjNw?width=497&height=833&cropmode=none)
+
+Now that you have the basemaps installed, lets [set up the transformation systems.](https://github.com/Andyjd86/gis/wiki/Setting-Up-Accurate-OSGB36-Coordinate-Transformations)
