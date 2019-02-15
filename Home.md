@@ -8,6 +8,10 @@ This Wiki is an attempt to bring together the knowledge that we have already gai
 
 The initial pages describe the installation and setup of QGIS 3.4 so that everyone can be working from the same software version, and be confident that the settings are also correct.
 
+### Issues
+If you have any questions or problems using QGIS and can't find the answer on the internet, please post an [issue](https://github.com/Andyjd86/gis/issues). In the future, it may be useful to create an FAQ that can answer common issues, or at least provide pointers to internet content.
+Think of it as the IT helpdesk but for more specific topic areas and contributed to by all GIS users.
+
 ### Going forward?
 It is hoped that the introduction of Microsoft Teams this Wiki can be migrated to there, and be combined with collaboration tools such as, OneNote, Teams Chat, SharePoint etc. To give a much more comprehensive knowledge base that staff from across the company can be a part of.
 
