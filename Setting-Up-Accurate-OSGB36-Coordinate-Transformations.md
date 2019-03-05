@@ -3,14 +3,14 @@ The default transformation for OSGB36 in QGIS 3.4 is not accurate enough for our
 To understand why Great Britain has a new transformation model called OSTN15 please see the Ordnance Survey blog post titled [Why the updated transformation model?](https://www.ordnancesurvey.co.uk/blog/2016/09/ostn15-new-geoid-britain/)  
 
 There is some more detailed information in the following PDF files.  
-[A Guide to Coordinate Systems in Great Britain](https://github.com/Andyjd86/gis/blob/master/A_Guide_to_Coordinate_Systems_in_Great_Britain.pdf)  
-[Transformations and OSGM15 - User Guide](https://github.com/Andyjd86/gis/blob/master/Transformations_and_OSGM15_User_Guide.pdf)
+[A Guide to Coordinate Systems in Great Britain](https://github.com/Andyjd86/gis/blob/master/Information/A_Guide_to_Coordinate_Systems_in_Great_Britain.pdf)  
+[Transformations and OSGM15 - User Guide](https://github.com/Andyjd86/gis/blob/master/Information/Transformations_and_OSGM15_User_Guide.pdf)
 
 ***
 ```diff
-+ After installation, a number of files are required to set up several aspects of QGIS 
-+ ready for production use. All of the files required are ready to download from the 
-+ <> Code section of this repository. 
++ After installation, a number of files are required to set up several aspects of QGIS
++ ready for production use. All of the files required are ready to download from the
++ <> Code section of this repository.
 + If you have already done this, please move on to the next step.
 ```
 ***
@@ -25,14 +25,14 @@ To take advantage of the more accurate transformation model in QGIS, a few steps
 
 * Click on the **SpatiaLite** option in the left panel.
 * In the connections window, click **New**.
-* Browse to the location of the downloaded files and choose ``osgb_calibration.sqlite`` and click **Open**.
+* Browse to the location of the downloaded files and choose ``Installation\osgb_calibration.sqlite`` and click **Open**.
 * If the layers do not show up, please click **Connect**. You should then see a number of layers listed, as in the table below.  
 
 ![](https://wgaqda.ch.files.1drv.com/y4mezv-1-4TFWOPexo7OIMr7lpvsEjUiKIYyYgWPEPmQp58Kjv-7w_iES-VDBvBuK--vPLEyOYcemfzxS2uRYnsiaZ1VlB-ZLwoyOoHj8ZsP-RF7dTS_-_V4NdpLGt-TOEgSrz7ecCFGvdLjoAlPP2DT7JUemdnzSH5Sr4GQTKo493fLib03J8Z7Cih3Vfm_8v3i4GsP3oatz1iQA5VDwunxQ?width=1002&height=687&cropmode=none)
 
 ```diff
-+ The information in this layer is derived from the OS reference stations, each of which 
-+ are accurately defined to both OSGB36 and ETRS89 coordinate systems. 
++ The information in this layer is derived from the OS reference stations, each of which
++ are accurately defined to both OSGB36 and ETRS89 coordinate systems.
 + Therefore each of the points is at the same location per station.
 ```
 
@@ -59,9 +59,9 @@ To take advantage of the more accurate transformation model in QGIS, a few steps
 
 * **In Windows Explorer** navigate to the location for the downloaded files. In another window navigate to ``C:\OSGeo4W64\share\proj``.
 * Copy all three of the following files into ``C:\OSGeo4W64\share\proj``.  
-``OSTN02_NTv2.gsb``  
-``OSTN15_NTv2_ETRStoOSGB.gsb``  
-``OSTN15_NTv2_OSGBtoETRS.gsb``
+``Installation\OSTN02_NTv2.gsb``  
+``Installation\OSTN15_NTv2_ETRStoOSGB.gsb``  
+``Installation\OSTN15_NTv2_OSGBtoETRS.gsb``
 
 ![](https://xtloeg.ch.files.1drv.com/y4mtoG5-D9KP0k3iys3s3c9QRaOhIqJtmSVAX3YFSaTh7YLy7azYPZpkYAXXqGH_IyEFoowsFhzC3ItI_-kPRpZBbBIgRcgswWWqZTyyfWOaytkqt0eUKzWJBZ6x6l1rwdBuVjGvEwfgRDUYimtSnhinV_cRLJDX6nst90urrjACGde8pOWGNGnU6BhERrgHZJLufTKVG4Z3OXeBs9Y56pqxQ?width=1920&height=1080&cropmode=none)
 
@@ -72,14 +72,14 @@ To take advantage of the more accurate transformation model in QGIS, a few steps
 
 ![](https://xtisig.ch.files.1drv.com/y4m0mMdjO9AKM_r0SXIGLlh_zdvn8QAuucdjQSW7hL3nfu747zf73G8INituYsokkoC6i3JyP_bozhaxK_xlkyzkRnjya7WUGBsvWRmVpsWumSw2LXj4dqsPWY_Q6StCI38LH1RbMsBnpiJqRk70rRkwKaQp2N8YpNTGy1JLmx9TqUOC90b9kAGZAghgUVD94y4U5exmEJTj3kEJ_-aonVN6w?width=1920&height=1080&cropmode=none)
 
-* For **Source CRS**, click the **Coordinate Systems** icon. 
-* In the resulting window, type ``ETRS89`` in the **Filter** bar. 
+* For **Source CRS**, click the **Coordinate Systems** icon.
+* In the resulting window, type ``ETRS89`` in the **Filter** bar.
 * Choose from the _Geographic Coordinate Systems_ sub menu, the ``ETRS89`` **Coordinate Reference System** with **Authority ID** ``ESPG:4258`` and click **Ok**.
 
 ![](https://xtktqg.ch.files.1drv.com/y4myozV7Kbwx6ZSB403zhYe57HbTQXCNbVUoT79avMg-ggL8cltk-9IKOTzQRXLh9LC8z6AT4cVwzny24jQ1mXicZ6tsj1vi1LZu4h9wwiHJFuaJVleDfrFn_5jRJvJ74_BoucJdlPKzIJLKl-rbzMYO_rzoJyQFKi01BF-zh12H5NrgJlykov6L6yxr309Xf5D8lUdQNu9WyTVqMmkcpq9Xg?width=1920&height=1080&cropmode=none)
 
-* For **Destination CRS**, click the **Coordinate Systems** icon. 
-* In the resulting window, type ``27700`` in the **Filter** bar. 
+* For **Destination CRS**, click the **Coordinate Systems** icon.
+* In the resulting window, type ``27700`` in the **Filter** bar.
 * Choose from the _Projected Coordinate Systems > Transverse Mercator_ sub menu, the ``OSGB 1936 / British National Grid`` **Coordinate Reference System** with **Authority ID** ``ESPG:27700`` and click **Ok**.
 
 ![](https://xtieqa.ch.files.1drv.com/y4mCVAOSoTa0d8WfEqVWimjOWTn66dnjTtOHqcAZssn8N45MI00BsrKgMI-FLnx2LjIVLr_2teoCjuz_mm3vKXofsurgl3dTy1hN_NbSigsJsR-kvCjoKRLscR6YjsUFcugyGPIZ17M8341WbtbxMeJn6W03n122pV3EU20IqrBjPtW9Ux8QMDM98Sn6WvHTl7GaLMCYJ1BF6UNhM5Wi7HXYA?width=1920&height=1080&cropmode=none)
@@ -98,19 +98,19 @@ To take advantage of the more accurate transformation model in QGIS, a few steps
 * This brings up a window similar to the ones we have seen above. In the **filter** bar, type ``27700`` and select ``OSGB 1936 / British National Grid`` **Coordinate Reference System** with **Authority ID** ``ESPG:27700`` as before and click **OK**
 
 ```diff
-+ You may find this choice will show up in the 
++ You may find this choice will show up in the
 + Recently used coordinate reference systems menu.
 ```
 
 ![](https://wgb1qw.ch.files.1drv.com/y4mKQIdyzC9PxQQOKVPKiNKIocVaGO4G4qYG_j2pgXBY4NiGpLJ6SzqONKWq_iLa2yISRnnK4seGE-Pkl-olsp-wgV16gb7uwnYZeFQ-HbP-RmRjQUv6BHw3XKerVIbcvoR-F8paPPtrPSh3eh0kVzDvxojeOZv2SjNTDgHR5kujo35SW-ga_X2IhtKnvMltQGUeWDsSF7__LBUgnH5Q8yqww?width=859&height=867&cropmode=none)
 
 ```diff
-+ Each time you change the coordinate reference system, 
-+ any layers that do not have the same projection, 
++ Each time you change the coordinate reference system,
++ any layers that do not have the same projection,
 + will present you with a choice of which transformation to use.
 ```
 
-* You may get presented with the following window. 
+* You may get presented with the following window.
 
 ![](https://wgbncq.ch.files.1drv.com/y4mq-2VN9Ekc2x3n1VsUU59gpak2oLEtJ8usU1sVc65e-x9aIYCkHs_SP0jD0VFk_7GB8iqsN2Hp3VQbIoC3F5d1g9PbK2sv2Ryottv5mGgaVBKpEPtM-BAu66gresfL_i2Lp1SKoQTw1vyPdQNxgYhpoq05ZSNh9R78doJK75w4jQk9OgAG3DnxFiPkLRNSAZY1d4NIVUAiMcAFxwtXl-FBw?width=1144&height=808&cropmode=none)
 
@@ -119,11 +119,11 @@ To take advantage of the more accurate transformation model in QGIS, a few steps
 **Destination Transformation** ``+nadgrids=OSTN15_NTv2_OSGBtoETRS.gsb``
 
 ```diff
-+ As we can save the default transformation for specific CRS transformations, 
++ As we can save the default transformation for specific CRS transformations,
 + we may decide to choose the defaults for a number of common scenarios.
 ```
 
-* Double click on the ``osnet_etrs`` layer. 
+* Double click on the ``osnet_etrs`` layer.
 * You should be presented with the same window as in the step above. Using the same options select the correct transformation.
 
 ![](https://wgbncq.ch.files.1drv.com/y4mq-2VN9Ekc2x3n1VsUU59gpak2oLEtJ8usU1sVc65e-x9aIYCkHs_SP0jD0VFk_7GB8iqsN2Hp3VQbIoC3F5d1g9PbK2sv2Ryottv5mGgaVBKpEPtM-BAu66gresfL_i2Lp1SKoQTw1vyPdQNxgYhpoq05ZSNh9R78doJK75w4jQk9OgAG3DnxFiPkLRNSAZY1d4NIVUAiMcAFxwtXl-FBw?width=1144&height=808&cropmode=none)
@@ -147,7 +147,7 @@ To take advantage of the more accurate transformation model in QGIS, a few steps
 
 ![](https://yucukg.ch.files.1drv.com/y4miaydmB6nODxLWX1K9LDyk7h4Yh083ZA4qLeT47OMUNPlc0x1VKuPSR43EdMgJUiwY4oj53Gm92YXldlzQ9OGGPbJiqssKRlK89j9yrGwdViCILLIaFwYjQb7EnEcXyO9bU1SO6pw3F7RE_zBfJPcQrZaAi9CLb8BCVMmjFF_LDWqK6us4ktc2ceIfZkgV7TnCGDQ0fB_RQD8CS0hF_iD7w?width=2560&height=1032&cropmode=none)
 
-* From the resulting choices under _Vector general_ select and double click ``Reproject layer``. 
+* From the resulting choices under _Vector general_ select and double click ``Reproject layer``.
 * You will be presented with the following dialog window. Fill in the options as shown and click **Run**.  
 **Input layer**: ``osnet_etrs [ESPG:4258]``  
 **Target CRS**: ``Project CRS: ESPG:27700 - OSGB 1936 / British National Grid``  
@@ -165,14 +165,14 @@ To take advantage of the more accurate transformation model in QGIS, a few steps
 ![](https://yudkew.ch.files.1drv.com/y4mdrmq4QApQHKlrGmLKRf1NjjLm3VR5SceeOaQa8WD6jjQhy0Hw_usvFpw09W9CreaX0b5JqVfr1A-DF0bWwTXRTh79BqZCBTbB8cZ-uI7_S4kW9qxwpi9FU128NT846cqd47ULlyLJUNarx4p73n17MYmfj0Sj0DRkcZ11Eyn3Q51dTuUf_FGylq3Y7C55WsIzlc4YQqcbfEJ3n_K0tecRg?width=1561&height=643&cropmode=none)
 
 * After the algorith has run, click **Close**.
-* You can see the results in the main window. The key thing to look at, is whether the two new points are reprojected within a few mm of each other. 
+* You can see the results in the main window. The key thing to look at, is whether the two new points are reprojected within a few mm of each other.
 * What you will typically find is that the reprojected point will sit on top of the point it originated from, rather than being reprojected over the top of the point with the matching coordinate system.
-* As these are within a few mm of each other this is within the error tolerance expected, and well within project level tolerances. 
+* As these are within a few mm of each other this is within the error tolerance expected, and well within project level tolerances.
 
 ![](https://yucbcq.ch.files.1drv.com/y4mPV4nGyYhWUwZN5cefqzN0-hrqqNmXzhg2xvQzPZcynwElKnNKqjB4SClgGafaxY7cxUBeLi2PIgsYRF6u_XHOken9WkYSn9rKE53i7PyA5-zKgdvn8DjgA6K-yxzEwGHVatTOfeIym2s_EiO4DxzI0fh9_VHrZ-dkvvzp4MhTxHyy65dFFDmTbtnclzbHe3QksU1oK9S3NSAYyKBeP1jfQ?width=2560&height=1032&cropmode=none)
 
 ```diff
-- It is critical that for each project using this method we manually check 
+- It is critical that for each project using this method we manually check
 - a sample of the data using an independent online checker to verify that
 - the transformations are working correctly.
 ```

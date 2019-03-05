@@ -5,7 +5,7 @@
 ***
 
 ```diff
-+ After installation, a number of files are required to set up several aspects of QGIS ready for production use. 
++ After installation, a number of files are required to set up several aspects of QGIS ready for production use.
 + All the files required are ready to download from the <> Code section of this repository.  
 + If you have already done this, please move on to the next step.
 ```
@@ -24,7 +24,7 @@
 * In QGIS, Open the Python Console by clicking on the **Python Console** icon ![Python Icon](https://wga4zw.ch.files.1drv.com/y4moL-ZxJqS5jCkB_qB59AsoXOt4yg8GYwzFuQVaMmUtZWLnw7oK2LtGulKFWMMeCGplgjeSBI8OM_4BXAS7HrLN96OXhfYfMX4XBjLSIWFEc9wcnvwrtkbBXvxfKKQM5TLwkcclDwX0-Zgy93ktmjQjj8QCcZQLtIdfZ6EoSvR1fr-RZ6Ean4a7-G8qXhuh_c2gB4-zk4KtWSBnX8MDnIw9w?width=30&height=28&cropmode=none) in the toolbar.
 * With the Python Console open, click the **Script Editor** icon ![Python Script Icon](https://wgcdwg.ch.files.1drv.com/y4m3xMbskv6TfnoYFm2ZWOu1EXBae9CZXVbGrFa0uVRreSRYUdX3AYOASqNv2pHCtxGWHqo6aF3ExR_Ee7KWv6MHhMArK4NHYISIw-rMR_m0s9Rk7Ha54r1FGkbtG3vM29_y4GWKXFdsbyWqSQBVKVLZG-5kbaNvO0mddrtvd7XyWErupMwgRlf44EmkgNVwTd0LwqDmiOPd0scESnrzz7mXg?width=26&height=28&cropmode=none) to open the scripting panel.
 * Click on the **Open Scripts...** icon ![Folder Icon](https://wgdtqw.ch.files.1drv.com/y4mm4DTg_ULOsCGTjdTsRazqM9yhadsULOdXESyULyLHVaerDFaB_0zBlEx0cKjeIa5Qaq0PtOeaFayXhxVU06epvrSlGBtKO30k1bAjrYgL2nqOGrDMPeQSu_iW2QybSXncVaiV9huSGB2vfhgX8hXV7KaN4UtSAN17YGPZMDO136Gcd_zhseqEb4aCQvw30GzQETkq6fsz93iczVAIpTk2Q?width=26&height=23&cropmode=none) and navigate to the ``gis-master`` folder you unzipped earlier.
-* Select the ``qgis_basemaps.py`` file and click **Open**.
+* Select the ``Resources\qgis_basemaps.py`` file and click **Open**.
 * Click the **Run Scripts** icon ![Folder Icon](https://wgbuua.ch.files.1drv.com/y4m-T53ZcTSo-Q-bnaT_YNS0KoJ2KqybKYCMA9xVzfFTVckJLYJcq_GsEeW9zIzkbYbeusPvldIg70--iNVWX3tstZrjssz0gpR9UGLEklJv01DtSJaHa79cMblhVpCtX2WbllDA7uhlFd-1VVnlvqEyPrz7lIeJ-2RoxddOESXiqSs1X72ohZ9zsSktjgLfp2zftrzIbHNsjU9wHj5esfRVw?width=21&height=20&cropmode=none) to start the script.
 * The script will run in the console panel and it will display ``>>>`` when it has finished running.
 
