@@ -55,7 +55,7 @@ _Typically ``http://osgeo4w-oslandia.com`` is reliable_
 * In the _New_ column, click once on the _Skip_ symbol for both **grass: GRASS GIS** and **qgis-ltr: QGIS Desktop (Long Term Release)**. This will change the values in this column to the current _Release Version_ of the software.  
 * No other options are necessary and you can click **Next >**
 
-![QGIS Installation Part 10](https://konrnw.ch.files.1drv.com/y4mfewLtn4rOxrE91tEC8V9oIC8ga3Wu5dE4YXdEJROnhBEwbQ-yTBnTq76dIXYKjVppT1HdF232ltAgeyH5Z26ikQ9FF5vQoKkyXhPHcmk_TLdyptPhYeFl_rveGlXqvuwVAqCMe5uRpPeJZ230v_R6Je1iZVhJsuBZkalQCQ9r-9WF2IWA7WJTyMBqCSqN5XdkMUHiDg231pdXlQmoQr8ug?width=1920&height=1080&cropmode=none)
+![QGIS Installation Part 10](https://konrnw.ch.files.1drv.com/y4mCIooWhTgDd3ZGad4gw6Y5jSzcT7JPhqKwvib_K1tOQLsoxSUMtx0A_PUEbJDPRF945x5FiGyHCdBdcvasnxTXWiunYg78endpzJaSGRfPWs9nCxUmv5Obsg8MqxNpGJ53_4_QlNwp1iT-OgytICkyRHaRhVv0KkLzxOzlvjUOkjW2SwjYxrcQxn4myn88aItN6C3UI9CcFSBYasQdhBy-Q?width=1920&height=1080&cropmode=none)
 
 * Tick the box that says **Install these packages to meet dependancies (RECOMMENDED)** and click **Next >**.
 
