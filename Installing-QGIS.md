@@ -52,7 +52,7 @@ _Typically ``http://osgeo4w-oslandia.com`` is reliable_
 ![QGIS Installation Part 9](https://xtlvwq.ch.files.1drv.com/y4mTxZnZurSlBmKTUXAg02gkJgfZLS-f7xx4SQ--Fuezn-Cp_jc8LIEK6faau1UE16eXlXGdO-XEfRVlzZswDeAwfa59NvISjsz8YVR6syQZEAIbIRnFfTURb9nPD9RSA7Wdc6sXlKG-yWmhJaM5B8Noyqc-rYKi2315X3LXo30Qz_eDDSWApVGzBJTgp3zh8JUfEEkzekabsFv2NsR_zSySA?width=1920&height=1080&cropmode=none)
 
 * Expand the **Desktop** section of the Category tree.  
-* In the _New_ column, click once on the _Skip_ symbol for both **grass: GRASS GIS** and **qgis: QGIS Desktop**. This will change the values in this column to the current _Release Version_ of the software.  
+* In the _New_ column, click once on the _Skip_ symbol for both **grass: GRASS GIS** and **qgis-lr: QGIS Desktop (Long Term Release)**. This will change the values in this column to the current _Release Version_ of the software.  
 * No other options are necessary and you can click **Next >**
 
 ![QGIS Installation Part 10](https://konrnw.ch.files.1drv.com/y4mfewLtn4rOxrE91tEC8V9oIC8ga3Wu5dE4YXdEJROnhBEwbQ-yTBnTq76dIXYKjVppT1HdF232ltAgeyH5Z26ikQ9FF5vQoKkyXhPHcmk_TLdyptPhYeFl_rveGlXqvuwVAqCMe5uRpPeJZ230v_R6Je1iZVhJsuBZkalQCQ9r-9WF2IWA7WJTyMBqCSqN5XdkMUHiDg231pdXlQmoQr8ug?width=1920&height=1080&cropmode=none)
