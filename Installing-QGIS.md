@@ -81,7 +81,7 @@ _Typically ``http://osgeo4w-oslandia.com`` is reliable_
 ***
 
 * Navigate to ``C:\`` and you should now see a new folder called ``OSGeo4W64``.
-* Inside this folder go into ``C:\OSGeo4W64\bin`` and look for the ``qgis-bin`` file. Double click to start **QGIS**.
+* Inside this folder go into ``C:\OSGeo4W64\bin`` and look for the ``qgis-ltr-bin`` file. Double click to start **QGIS**.
 
 ![QGIS Install Location](https://k14nca.ch.files.1drv.com/y4m04F4ticggU18-lBTa0RlmGjIwFB8H5JN8DOgiDwrkZGJf74d8G4e6bTWfCyRMQpJIFv1HC_KAh1mpJO9l3sQU28-i4km7Y4R5b3fpmrF1aNdYoL-qLugRaz5U0C5Go2M8mjORzx9TslKAD45sk4oyVL89MGTwjT48IDh8SicVRqJPgI6QjegKYZUaat9l4_oMhr60NC4xa5JRFlqfsocHA?width=1920&height=964&cropmode=none)
 
